@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PATITAS | Tienda</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%90%BE</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-patitas sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">PATI<span>TAS</span></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="tienda.html"
+                >Tienda</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                >Más</a
+              >
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li>
+                  <a class="dropdown-item" href="blog.html"
+                    ><i class="bi bi-journal-text me-2"></i>Blog</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="noticias.html"
+                    ><i class="bi bi-megaphone me-2"></i>Noticias</a
+                  >
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="section-alt py-5 text-center">
+      <div class="container">
+        <p class="eyebrow">Catálogo</p>
+        <h1>Nuestros Productos</h1>
+        <p class="text-muted col-lg-7 mx-auto">
+          Alimento, accesorios y servicios para el bienestar de tu mascota.
+        </p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <ul class="nav nav-tabs mb-4" id="tiendaTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link active"
+              data-bs-toggle="tab"
+              data-bs-target="#alimento"
+              type="button"
+              role="tab"
+            >
+              Alimento
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              data-bs-toggle="tab"
+              data-bs-target="#accesorios"
+              type="button"
+              role="tab"
+            >
+              Accesorios
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              data-bs-toggle="tab"
+              data-bs-target="#servicios2"
+              type="button"
+              role="tab"
+            >
+              Servicios
+              <span class="badge text-bg-warning text-dark ms-1">Novedad</span>
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="alimento" role="tabpanel">
+            <p class="text-muted mb-4">Categoría Alimento</p>
+            <div class="row g-4">
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card card-patitas h-100">
+                  <span class="badge text-bg-danger position-absolute m-2 end-0"
+                    >Oferta -20%</span
+                  >
+                  <img
+                    src="img/croqueta2.jpg"
+                    class="card-img-top"
+                    loading="lazy"
+                    style="height: 200px; object-fit: cover"
+                    alt="Alimento para perro adulto"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Croquetas Perro Adulto</h5>
+                    <p class="card-text text-muted small">
+                      Fórmula balanceada con proteína de pollo, bolsa de 15kg.
+                    </p>
+                    <div
+                      class="d-flex justify-content-between align-items-center"
+                    >
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-primary-patitas"
+                        data-bs-toggle="tooltip"
+                        title="Disponible en bolsas de 3kg, 8kg y 15kg"
+                      >
+                        Ver presentaciones
+                      </button>
+                      <span class="fw-semibold">S/ 145.00</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card card-patitas h-100">
+                  <span class="badge text-bg-danger position-absolute m-2 end-0"
+                    >Oferta -15%</span
+                  >
+                  <img
+                    src="img/croquetagato.webp"
+                    class="card-img-top"
+                    loading="lazy"
+                    style="height: 200px; object-fit: cover"
+                    alt="Alimento para gato"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Croquetas Gato Adulto</h5>
+                    <p class="card-text text-muted small">
+                      Con salmón real y control de bola de pelo, bolsa de 7.5kg.
+                    </p>
+                    <div
+                      class="d-flex justify-content-between align-items-center"
+                    >
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-primary-patitas"
+                        data-bs-toggle="tooltip"
+                        title="Disponible en bolsas de 1.5kg, 3kg y 7.5kg"
+                      >
+                        Ver presentaciones
+                      </button>
+                      <span class="fw-semibold">S/ 98.00</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card card-patitas h-100">
+                  <span class="badge text-bg-danger position-absolute m-2 end-0"
+                    >Oferta -10%</span
+                  >
+                  <img
+                    src="img/perroschiquitos.jpeg"
+                    class="card-img-top"
+                    loading="lazy"
+                    style="height: 200px; object-fit: cover"
+                    alt="Alimento para cachorro"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Croquetas Cachorro</h5>
+                    <p class="card-text text-muted small">
+                      Fórmula de crecimiento con DHA para el desarrollo
+                      cerebral.
+                    </p>
+                    <div
+                      class="d-flex justify-content-between align-items-center"
+                    >
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-primary-patitas"
+                        data-bs-toggle="tooltip"
+                        title="Disponible en bolsas de 2kg y 8kg"
+                      >
+                        Ver presentaciones
+                      </button>
+                      <span class="fw-semibold">S/ 110.00</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="accesorios" role="tabpanel">
+            <p class="text-muted mb-4">Categoría Accesorios</p>
+            <div class="row g-4">
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card card-patitas h-100 text-center p-3">
+                  <img
+                    src="img/correa.webp"
+                    class="card-img-top rounded-patitas"
+                    loading="lazy"
+                    style="height: 200px; object-fit: cover"
+                    alt="Correa para perro"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Correa Ajustable</h5>
+                    <p class="card-text text-muted small">
+                      Correa acolchada de 1.5m, resistente al agua.
+                    </p>
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-success"
+                      data-bs-toggle="tooltip"
+                      title="Disponible en 4 colores"
+                    >
+                      Ver especificaciones
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card card-patitas h-100 text-center p-3">
+                  <img
+                    src="img/perro4.jpeg"
+                    class="card-img-top rounded-patitas"
+                    loading="lazy"
+                    style="height: 200px; object-fit: cover"
+                    alt="Cama para mascota"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Cama Acolchada</h5>
+                    <p class="card-text text-muted small">
+                      Base antideslizante, funda desmontable y lavable.
+                    </p>
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-success"
+                      data-bs-toggle="tooltip"
+                      title="Disponible en talla S, M y L"
+                    >
+                      Ver especificaciones
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card card-patitas h-100 text-center p-3">
+                  <img
+                    src="img/rascador.jpg"
+                    class="card-img-top rounded-patitas"
+                    loading="lazy"
+                    style="height: 200px; object-fit: cover"
+                    alt="Rascador para gato"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Rascador para Gato</h5>
+                    <p class="card-text text-muted small">
+                      Torre de 90cm forrada en sisal, con plataforma superior.
+                    </p>
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-success"
+                      data-bs-toggle="tooltip"
+                      title="Incluye juguete colgante"
+                    >
+                      Ver especificaciones
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="servicios2" role="tabpanel">
+            <p class="text-muted mb-4">Categoría Servicios</p>
+            <div class="row g-4">
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card card-patitas h-100 p-3">
+                  <div class="card-body">
+                    <span class="badge-mascota mb-2"
+                      ><i class="bi bi-droplet-fill"></i> 45 min</span
+                    >
+                    <h5 class="card-title">Baño y Corte</h5>
+                    <p class="card-text text-muted small">
+                      Baño con shampoo hipoalergénico, secado y corte de pelo a
+                      tijera o máquina.
+                    </p>
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-primary-patitas"
+                      data-bs-toggle="tooltip"
+                      title="Precio según tamaño de la mascota"
+                    >
+                      Ver detalles
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card card-patitas h-100 p-3">
+                  <div class="card-body">
+                    <span class="badge-mascota mb-2"
+                      ><i class="bi bi-clipboard2-pulse-fill"></i> 30 min</span
+                    >
+                    <h5 class="card-title">Consulta General</h5>
+                    <p class="card-text text-muted small">
+                      Revisión completa con veterinario colegiado, incluye
+                      control de peso.
+                    </p>
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-primary-patitas"
+                      data-bs-toggle="tooltip"
+                      title="Requiere cita previa desde Contacto"
+                    >
+                      Ver detalles
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card card-patitas h-100 p-3">
+                  <div class="card-body">
+                    <span class="badge-mascota mb-2"
+                      ><i class="bi bi-shield-fill-check"></i> 15 min</span
+                    >
+                    <h5 class="card-title">Vacunación</h5>
+                    <p class="card-text text-muted small">
+                      Aplicación de vacunas con registro en cartilla sanitaria.
+                    </p>
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-primary-patitas"
+                      data-bs-toggle="tooltip"
+                      title="Trae la cartilla de tu mascota si tiene una"
+                    >
+                      Ver detalles
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-patitas py-4">
+      <div
+        class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2"
+      >
+        <span class="small">PATITAS — Tienda y veterinaria</span>
+        <span class="small text-center"
+          >Evaluación Integral ISIL © 2026-I
+        </span>
+        <span>
+          <a href="https://www.instagram.com/patitas.veterinaria/" class="me-3"
+            ><i class="bi bi-instagram"></i
+          ></a>
+          <a href="https://www.youtube.com/@ladogtora" class="me-3"
+            ><i class="bi bi-youtube"></i
+          ></a>
+          <a href="https://www.tiktok.com/@cmv.patitas" class="me-3"
+            ><i class="bi bi-tiktok"></i
+          ></a>
+        </span>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const tooltipTriggerList = document.querySelectorAll(
+        '[data-bs-toggle="tooltip"]',
+      );
+      [...tooltipTriggerList].map((el) => new bootstrap.Tooltip(el));
+    </script>
+  </body>
+</html>
